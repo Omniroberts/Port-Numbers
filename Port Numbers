@@ -1,0 +1,95 @@
+| Port     | Service               |
+| -------- | --------------------- |
+| **80**   | HTTP                  |
+| **443**  | HTTPS                 |
+| **8080** | HTTP Proxy / Web Apps |
+| **8443** | Alternate HTTPS       |
+| Port     | Service       |
+| -------- | ------------- |
+| **22**   | SSH           |
+| **23**   | Telnet        |
+| **3389** | RDP           |
+| **5900** | VNC           |
+| **21**   | FTP (Control) |
+| **20**   | FTP (Data)    |
+| **69**   | TFTP (UDP)    |
+| Port    | Service                                |
+| ------- | -------------------------------------- |
+| **135** | RPC                                    |
+| **137** | NetBIOS Name Service                   |
+| **138** | NetBIOS Datagram                       |
+| **139** | SMB over NetBIOS                       |
+| **445** | SMB Direct (Core Windows File Sharing) |
+| Port    | Service    |
+| ------- | ---------- |
+| **25**  | SMTP       |
+| **587** | SMTP (TLS) |
+| **110** | POP3       |
+| **995** | POP3S      |
+| **143** | IMAP       |
+| **993** | IMAPS      |
+| Port        | Service       |
+| ----------- | ------------- |
+| **53**      | DNS (TCP/UDP) |
+| **67/68**   | DHCP          |
+| **123**     | NTP           |
+| **161/162** | SNMP          |
+| **179**     | BGP           |
+| **514**     | Syslog        |
+| **1900**    | UPnP          |
+| Port      | Service         |
+| --------- | --------------- |
+| **3306**  | MySQL           |
+| **5432**  | PostgreSQL      |
+| **1521**  | Oracle Database |
+| **1433**  | MSSQL           |
+| **27017** | MongoDB         |
+| **6379**  | Redis           |
+| Port    | Service  |
+| ------- | -------- |
+| **389** | LDAP     |
+| **636** | LDAPS    |
+| **88**  | Kerberos |
+| Port     | Service     |
+| -------- | ----------- |
+| **500**  | IKE/IPSec   |
+| **4500** | NAT-T IPSec |
+| **1194** | OpenVPN     |
+| **1723** | PPTP        |
+| Port                   | Service            |
+| ---------------------- | ------------------ |
+| **25**                 | SMTP               |
+| **161**                | SNMP               |
+| **631**                | CUPS Print Service |
+| **2049**               | NFS                |
+| **8081 / 8000 / 8888** | Common Web Panels  |
+Quick Memory Tips
+
+80/443 = Web
+
+22 = SSH
+
+445 = SMB
+
+53 = DNS
+
+3306 = MySQL
+
+3389 = RDP
+
+5432 = Postgres
+
+25 = SMTP
+
+1194 = OpenVPN
+📌 Pentester Notes
+
+SMB ports (139 + 445) often lead to huge vulnerabilities.
+
+DNS (53) is often misconfigured.
+
+SNMP (161/162) reveals system info when left open.
+
+Databases (3306 / 5432 / 1433) can leak credentials or allow login.
+
+RDP (3389) should ALWAYS be checked for brute force or weak configs
