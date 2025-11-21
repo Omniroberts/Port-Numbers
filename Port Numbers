@@ -93,3 +93,79 @@ SNMP (161/162) reveals system info when left open.
 Databases (3306 / 5432 / 1433) can leak credentials or allow login.
 
 RDP (3389) should ALWAYS be checked for brute force or weak configs
+
+# 🔥 Essential Ports for Pentesting & Bug Bounty
+
+A clean and accurate list of the **only ports you truly need** to be effective as a junior pentester or bug bounty hunter.
+
+---
+
+## 🧱 Core TCP/UDP Ports
+
+| Port | Protocol | Service | Purpose |
+|------|----------|---------|---------|
+| 20/21 | TCP | FTP | File transfers, upload vulns |
+| 22 | TCP | SSH | Secure remote shell |
+| 23 | TCP | Telnet | Insecure shell (cleartext) |
+| 25 | TCP | SMTP | Email & spoofing |
+| 53 | TCP/UDP | DNS | Subdomains, poisoning |
+| 67/68 | UDP | DHCP | Network attacks |
+| 69 | UDP | TFTP | Unauthenticated file transfer |
+| 80 | TCP | HTTP | Web apps |
+| 110 | TCP | POP3 | Email creds |
+| 119 | TCP | NNTP | Legacy |
+| 135 | TCP | RPC | Windows exploitation |
+| 139 | TCP | NetBIOS | SMB enumerations |
+| 143 | TCP | IMAP | Email creds |
+| 161/162 | UDP | SNMP | Network device takeover |
+| 389 | TCP | LDAP | Active Directory |
+| 443 | TCP | HTTPS | Secure web apps |
+| 445 | TCP | SMB | Windows file shares |
+| 514 | UDP | Syslog | Logging attacks |
+| 873 | TCP | Rsync | Backup misconfigurations |
+| 2049 | TCP/UDP | NFS | File access without auth |
+| 3306 | TCP | MySQL | Databases |
+| 3389 | TCP | RDP | Remote desktop |
+| 5432 | TCP | PostgreSQL | Databases |
+| 5900 | TCP | VNC | Remote GUI access |
+| 6379 | TCP | Redis | Memory DB exploit surface |
+
+---
+
+## 🌐 Web & Bug Bounty Ports (Most Important)
+
+| Port | Service |
+|------|---------|
+| 80 | HTTP |
+| 443 | HTTPS |
+| 8080 | Alternate HTTP (Burp, Java apps) |
+| 8443 | Alternate HTTPS |
+| 8000 | Dev servers, APIs |
+| 8001 | Admin dashboards |
+| 5000–5001 | Flask apps, APIs |
+| 8888 | Jupyter / dev platforms |
+
+---
+
+## 🗂️ Quick Notes
+
+- Ports reveal **what service is running**.
+- Your hacking strategy often starts with:  
+  **“What port is open → what service → what vulnerability?”**
+- SMB, SSH, DNS, and web ports are the **most common attack surfaces**.
+
+---
+
+## ⭐ Recommended Tools for Port Enumeration
+
+- `nmap`
+- `rustscan`
+- `netcat`
+- `ss`
+- `netstat`
+
+---
+
+## ✔️ License
+Free to use for learning, studying, and building your pentest notes.
+
